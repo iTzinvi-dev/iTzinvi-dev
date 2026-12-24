@@ -25,4 +25,4 @@
 
 <a href="https://github.com/itzinvi-dev">GitHub</a> · <a href="https://www.itzinvi.tech">Website</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=itzinvi-dev">GitSkins</a></sub>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=itzinvi-dev">🖤</a></sub>
